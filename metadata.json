@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Booking Platform",
+  "description": "A responsive, client-side hotel booking application with beautiful design, featuring home, hotel list, room details, booking form, and booking confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
